@@ -17,14 +17,14 @@ I build **production-ready web applications** with scalable backend systems, rea
 ---
 
 ## 🌐 Portfolio
-👉 https://your-portfolio-link.com  
+👉 https://amal-sumesh.vercel.app
 
 ---
 
 ## 📫 Contact
-- 📧 amansumesh2005@gmail.com  
-- 🔗 LinkedIn: https://linkedin.com/in/your-linkedin-username  
-- 🌐 Portfolio: https://your-portfolio-link.com  
+- 📧 amalsumesh2005@gmail.com  
+- 🔗 LinkedIn: www.linkedin.com/in/amal-sumesh
+- 🌐 Portfolio: https://amal-sumesh.vercel.app
 
 ---
 
