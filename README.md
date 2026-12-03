@@ -101,12 +101,12 @@
 <h2 align="center">📊 GitHub Statistics</h2>
 
 <p align="center">
-  <img height="195" src="https://github-readme-stats.shion.dev/api?username=AmalSumesh&theme=radical&hide_border=false&include_all_commits=true&count_private=true&show_icons=true"/>
-  <img height="195" src="https://github-readme-stats.shion.dev/api/top-langs/?username=AmalSumesh&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact"/>
+  <img width="340" src="https://github-readme-stats.shion.dev/api?username=AmalSumesh&theme=radical&hide_border=false&include_all_commits=true&count_private=true&show_icons=true&line_height=20&card_width=425"/>
+  <img width="240" src="https://github-readme-stats.shion.dev/api/top-langs/?username=AmalSumesh&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact&langs_count=6&card_width=300"/>
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com/?user=AmalSumesh&theme=radical&hide_border=false"/>
+  <img width="420" src="https://streak-stats.demolab.com/?user=AmalSumesh&theme=radical&hide_border=false"/>
 </p>
 
 <h2 align="center">📈 Contribution Graph</h2>
