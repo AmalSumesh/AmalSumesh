@@ -82,7 +82,7 @@ I enjoy solving engineering problems, experimenting with emerging technologies a
 
 ## GitHub Statistics
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AmalSumesh&show_icons=true&hide_border=true&theme=transparent" alt="GitHub Statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmalSumesh&layout=compact&hide_border=true&theme=transparent" alt="Top Languages" />
-</p>
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=AmalSumesh&theme=highcontrast&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=AmalSumesh&theme=highcontrast&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=AmalSumesh&theme=highcontrast&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
