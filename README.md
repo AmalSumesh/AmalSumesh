@@ -19,9 +19,9 @@
   <img src="https://img.shields.io/github/followers/AmalSumesh?label=Followers&style=for-the-badge&logo=github&color=0A66C2"/>
 </p>
 
-<br/>
-
-<h2 align="center">👋 About Me</h2>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0A66C2,50:7F00FF,100:E100FF&height=56&text=About%20Me&fontSize=24&fontColor=ffffff&fontAlign=50&fontAlignY=52" width="360" alt="About Me"/>
+</p>
 
 <table align="center" width="90%">
   <tr>
@@ -36,9 +36,9 @@
   </tr>
 </table>
 
-<br/>
-
-<h2 align="center">🎯 Quick Snapshot</h2>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0A66C2,50:7F00FF,100:E100FF&height=56&text=Quick%20Snapshot&fontSize=24&fontColor=ffffff&fontAlign=50&fontAlignY=52" width="360" alt="Quick Snapshot"/>
+</p>
 
 <table align="center">
   <tr>
@@ -49,9 +49,9 @@
   </tr>
 </table>
 
-<br/>
-
-<h2 align="center">🚀 Tech Stack</h2>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0A66C2,50:7F00FF,100:E100FF&height=56&text=Tech%20Stack&fontSize=24&fontColor=ffffff&fontAlign=50&fontAlignY=52" width="360" alt="Tech Stack"/>
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
@@ -96,9 +96,9 @@
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub%20Actions"/>
 </p>
 
-<br/>
-
-<h2 align="center">📊 GitHub Statistics</h2>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0A66C2,50:7F00FF,100:E100FF&height=56&text=GitHub%20Statistics&fontSize=24&fontColor=ffffff&fontAlign=50&fontAlignY=52" width="360" alt="GitHub Statistics"/>
+</p>
 
 <p align="center">
   <img width="340" src="https://github-readme-stats.shion.dev/api?username=AmalSumesh&theme=radical&hide_border=false&include_all_commits=true&count_private=true&show_icons=true&line_height=20&card_width=425"/>
@@ -109,25 +109,25 @@
   <img width="420" src="https://streak-stats.demolab.com/?user=AmalSumesh&theme=radical&hide_border=false"/>
 </p>
 
-<h2 align="center">📈 Contribution Graph</h2>
-
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=AmalSumesh&theme=react-dark&hide_border=true&area=true&custom_title=Contribution%20Activity"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0A66C2,50:7F00FF,100:E100FF&height=56&text=Contribution%20Graph&fontSize=24&fontColor=ffffff&fontAlign=50&fontAlignY=52" width="360" alt="Contribution Graph"/>
 </p>
 
-<br/>
+<p align="center">
+  <img width="90%" src="https://ghchart.rshah.org/7F00FF/AmalSumesh" alt="Contribution heatmap"/>
+</p>
 
 <table align="center">
   <tr>
     <td align="center" width="600">
-      💬 <i>"Code is like humor. When you have to explain it, it's bad."</i>
+      <i>"Code is like humor. When you have to explain it, it's bad."</i>
     </td>
   </tr>
 </table>
 
-<br/>
-
-<h3 align="center">📫 Let's build something together!</h3>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0A66C2,50:7F00FF,100:E100FF&height=56&text=Let%27s%20Build%20Something%20Together&fontSize=24&fontColor=ffffff&fontAlign=50&fontAlignY=52" width="360" alt="Let's Build Something Together"/>
+</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E100FF,50:7F00FF,100:0A66C2&height=120&section=footer" width="100%"/>
