@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,50:0EA5E9,100:22D3EE&height=220&section=header&text=Amal%20Sumesh&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%2FML%20Engineer&descSize=20&descAlignY=58" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,50:0EA5E9,100:22D3EE&height=170&section=header&text=Amal%20Sumesh&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%2FML%20Engineer&descSize=16&descAlignY=58" width="100%"/>
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0A66C2,50:0EA5E9,100:22D3EE&height=64&text=About%20Me&fontSize=34&fontColor=ffffff&fontAlign=50&fontAlignY=52" width="100%" alt="About Me"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0A66C2,50:0EA5E9,100:22D3EE&height=48&text=About%20Me&fontSize=24&fontColor=ffffff&fontAlign=50&fontAlignY=52" width="100%" alt="About Me"/>
 </p>
 
 <table align="center" width="90%">
@@ -37,20 +37,7 @@
 </table>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0A66C2,50:0EA5E9,100:22D3EE&height=64&text=Quick%20Snapshot&fontSize=34&fontColor=ffffff&fontAlign=50&fontAlignY=52" width="100%" alt="Quick Snapshot"/>
-</p>
-
-<table align="center">
-  <tr>
-    <td align="center" width="200" height="90">🎓<br/><b>Education</b><br/><sub>Integrated M.Tech, VIT Vellore</sub></td>
-    <td align="center" width="200" height="90">💼<br/><b>Focus</b><br/><sub>Full-Stack &amp; AI/ML</sub></td>
-    <td align="center" width="200" height="90">🔬<br/><b>Interests</b><br/><sub>GenAI · RAG · NLP</sub></td>
-    <td align="center" width="200" height="90">☁️<br/><b>Deployment</b><br/><sub>Azure · Docker · Vercel</sub></td>
-  </tr>
-</table>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0A66C2,50:0EA5E9,100:22D3EE&height=64&text=Tech%20Stack&fontSize=34&fontColor=ffffff&fontAlign=50&fontAlignY=52" width="100%" alt="Tech Stack"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0A66C2,50:0EA5E9,100:22D3EE&height=48&text=Tech%20Stack&fontSize=24&fontColor=ffffff&fontAlign=50&fontAlignY=52" width="100%" alt="Tech Stack"/>
 </p>
 
 <p align="center">
@@ -97,7 +84,7 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0A66C2,50:0EA5E9,100:22D3EE&height=64&text=GitHub%20Statistics&fontSize=34&fontColor=ffffff&fontAlign=50&fontAlignY=52" width="100%" alt="GitHub Statistics"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0A66C2,50:0EA5E9,100:22D3EE&height=48&text=GitHub%20Statistics&fontSize=24&fontColor=ffffff&fontAlign=50&fontAlignY=52" width="100%" alt="GitHub Statistics"/>
 </p>
 
 <p align="center">
@@ -110,7 +97,7 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0A66C2,50:0EA5E9,100:22D3EE&height=64&text=Contribution%20Graph&fontSize=34&fontColor=ffffff&fontAlign=50&fontAlignY=52" width="100%" alt="Contribution Graph"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0A66C2,50:0EA5E9,100:22D3EE&height=48&text=Contribution%20Graph&fontSize=24&fontColor=ffffff&fontAlign=50&fontAlignY=52" width="100%" alt="Contribution Graph"/>
 </p>
 
 <p align="center">
@@ -121,18 +108,6 @@
   </picture>
 </p>
 
-<table align="center">
-  <tr>
-    <td align="center" width="600">
-      <i>"Code is like humor. When you have to explain it, it's bad."</i>
-    </td>
-  </tr>
-</table>
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0A66C2,50:0EA5E9,100:22D3EE&height=64&text=Let%27s%20Build%20Something%20Together&fontSize=34&fontColor=ffffff&fontAlign=50&fontAlignY=52" width="100%" alt="Let's Build Something Together"/>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:0EA5E9,100:0A66C2&height=120&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:0EA5E9,100:0A66C2&height=100&section=footer" width="100%"/>
 </p>
